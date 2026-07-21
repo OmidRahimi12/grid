@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    height: 100vh;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(4,200px);
+    grid-template-rows: repeat(3,200px);
+    grid-template-areas:
+        "box1 box1 box2"
+        "box3 box4 box2"
+        "box3 box4 box5";
+
+
+}
+
+#food {
+    background-color: aqua;
+    text-align: center;
+    padding: 2em;
+    font-size: 1.4rem;
+    border-radius: 10px;
+
+}
+
+#food1 {
+   background-image: url(./images/andre-filipe-tgquwJMTbZQ-unsplash.jpg);
+  background-size: cover;
+  border-radius: 10px;
+
+}
+#food2{
+  background-image: url(./images/fujiphilm-Ch8MX_L4xtM-unsplash\ \(1\).jpg);
+  background-size: cover;
+  border-radius: 10px;
+}
+#food3{
+  background-image: url(./images/fujiphilm-HVUSherHy74-unsplash.jpg);
+  background-size: cover;
+  border-radius: 10px;
+}
+#food4{
+  background-image: url(./images/IMG-20260714-WA0010.jpg);
+  background-size: cover;
+  border-radius: 10px;
+}
+#food5{
+  background-image: url(./images/pexels-cede-joey-2050570-31023371.jpg);
+  background-size: cover;
+  border-radius: 10px;
+}
